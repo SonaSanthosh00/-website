@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eaf6fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 900px;
+    display: flex;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* LEFT CARD */
+.calculator {
+    background: #ffffff;
+    width: 50%;
+    padding: 35px;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.header a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #3b82f6;
+}
+
+/* LABELS */
+label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* INPUT BOX */
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cfd8dc;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.input-box span {
+    font-size: 14px;
+    color: #777;
+    margin: 0 6px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+/* ROW */
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+/* RADIO */
+.radio-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cfd8dc;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+.radio-box input {
+    margin-right: 10px;
+}
+
+/* BUTTON */
+.btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #d6e635;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* RIGHT CARD */
+.result {
+    background: #0f2a3a;
+    width: 50%;
+    padding: 40px;
+    color: white;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    /* CURVE RIGHT SIDE */
+    border-top-right-radius: 80px;
+    border-bottom-right-radius: 80px;
+}
+
+/* IMAGE */
+.result-img {
+    width: 160px;
+    margin: 0 auto 20px;
+}
+
+/* TEXT */
+.result h2 {
+    margin-bottom: 12px;
+}
+
+.result p {
+    font-size: 14px;
+    color: #cfd8dc;
+}
